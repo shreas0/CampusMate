@@ -4,6 +4,10 @@ hey, this is campusmate. made this app because juggling college timetables, assi
 
 it's a simple, clean, and completely offline student companion android app to keep track of daily college stuff in one spot.
 
+download
+you can download the ready-to-install apk directly from the repo:
+[download campusmate.apk](apk/campusmate.apk)
+
 what it has
 - dashboard: shows today's date, quick schedule of your classes today, pending work count, and a warning if your attendance in any subject is dipping below 75%.
 - timetable: add your classes for each day of the week, with room number, teacher, and timing. filter easily by day.
